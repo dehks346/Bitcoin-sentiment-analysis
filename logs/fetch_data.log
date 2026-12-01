@@ -2361,3 +2361,7 @@
 2026-11-30 03:51:51,876 - INFO - Stored 74 new articles out of 100 fetched
 2026-11-30 03:51:52,123 - ERROR - Error in fetching daily summary: single positional indexer is out-of-bounds
 2026-11-30 03:51:52,123 - INFO - Process completed: 74 articles stored, training data not stored
+2026-12-01 11:22:38,437 - INFO - Starting data fetch and store process
+2026-12-01 11:22:40,285 - INFO - Stored 92 new articles out of 99 fetched
+2026-12-01 11:22:40,765 - INFO - Training data stored successfully
+2026-12-01 11:22:40,765 - INFO - Process completed: 92 articles stored, training data stored
