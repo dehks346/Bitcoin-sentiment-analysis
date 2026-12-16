@@ -2421,3 +2421,7 @@
 2026-12-15 16:19:02,217 - INFO - Stored 64 new articles out of 99 fetched
 2026-12-15 16:19:02,565 - INFO - Training data stored successfully
 2026-12-15 16:19:02,565 - INFO - Process completed: 64 articles stored, training data stored
+2026-12-16 10:01:16,312 - INFO - Starting data fetch and store process
+2026-12-16 10:01:18,604 - INFO - Stored 60 new articles out of 99 fetched
+2026-12-16 10:01:19,308 - INFO - Training data stored successfully
+2026-12-16 10:01:19,308 - INFO - Process completed: 60 articles stored, training data stored
