@@ -2478,3 +2478,7 @@
 2026-12-29 04:31:18,278 - WARNING - Crumb fetch rate-limited (HTTP 429), continuing without crumb
 2026-12-29 04:31:18,385 - ERROR - Error in fetching daily summary: single positional indexer is out-of-bounds
 2026-12-29 04:31:18,385 - INFO - Process completed: 71 articles stored, training data not stored
+2026-12-30 03:09:49,438 - INFO - Starting data fetch and store process
+2026-12-30 03:09:51,041 - INFO - Stored 76 new articles out of 95 fetched
+2026-12-30 03:09:51,307 - ERROR - Error in fetching daily summary: single positional indexer is out-of-bounds
+2026-12-30 03:09:51,307 - INFO - Process completed: 76 articles stored, training data not stored
